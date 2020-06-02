@@ -1,4 +1,3 @@
-# Commands
 The following are valid commands for the Annie May Discord bot. Please note that every one of these is to be used with the `~` prefix. Anything between `<>` is a parameter that needs to be filled in order for the command to work. Do note that most of these commands have some aliases which will not be listed here.
 
 ### Help commands
