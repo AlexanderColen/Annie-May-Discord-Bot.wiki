@@ -7,14 +7,18 @@ These commands provide help with overall bot usage.
 * `help find`
 * `help anime`
 * `help manga`
+* `help character`
+* `help studio`
 * `help user`
 * `help setup`
 
-### Anime/Manga search commands
-These commands let you search Anilist's database for anime/manga.
+### Anime/Manga-related search commands
+These commands let you search Anilist's database for anime/manga/characters/studios.
 * `find <search criteria>`
 * `anime <search criteria / id>`
 * `manga <search criteria / id>`
+* `character <search criteria / id>`
+* `studio <search criteria / id>`
 
 ### User search
 These commands let you search Anilist's database for users and displays their anime/manga statistics.
