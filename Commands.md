@@ -13,6 +13,9 @@ These commands provide help with overall bot usage.
 * `help user`
 * `help setup`
 
+### Information regarding Annie May.
+* `about`
+
 ### Anime/Manga-related search commands
 These commands let you search Anilist's database for anime/manga/characters/staff/studios.
 * `find <search criteria>`
